@@ -1,0 +1,69 @@
+
+@media(max-width:480px){
+    header .container{
+        padding: 0;
+    }
+    header .navbar{
+        padding: 0;
+    }
+    header .container-fluid{
+        padding: 0;
+    }
+}
+@media (min-width: 640px) {
+    /* header{
+        padding: 12px 24px;
+    } */
+    header nav .icon{
+        width: 44px;
+        height: 44px;
+    }
+    header nav .navbar-brand h1{
+        font-size: 24px;
+    }
+    header nav .navbar-collapse .img{
+        width: 40px;
+        height: 40px;
+    }
+    header nav .navbarBtns{
+        gap: 12px ;
+    }
+    header nav .navbarBtns button:not(.btn-purple){
+        width: 40px;
+        height: 40px;
+        padding: 10px 20px;
+    }
+    main {
+        padding: 32px 24px;
+    }
+    main .stats .item{
+        padding: 20px;
+        gap: 16px;
+    }
+    main .stats .item .icon{
+        width: 48px;
+        flex-shrink: 0;
+    }
+    main .stats .item .text p{
+        font-size: 12px ;
+    }
+    main .stats .item .text span{
+        font-size: 24px ;
+    }
+}
+@media (min-width: 1024px) {
+    main {
+        padding: 32px 32px;
+    }
+}
+@media (min-width: 1280px) {
+    main .contacts #displayFav  a,
+    main .contacts #displayEme  a{
+    background-color: #fbf9fa;
+    border-radius: 12px;
+    &:hover{
+        background-color: #FFFBEB;
+        border-color: #FFFBEB;
+    }
+}
+}
